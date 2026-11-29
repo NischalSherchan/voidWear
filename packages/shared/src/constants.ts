@@ -10,3 +10,14 @@ export type ProductStatus =
 export const API_ROUTES = {
   PRODUCTS: "/products",
 } as const;
+
+// cloudinary
+export const CLOUDINARYEr = 'CLOUDINARY';
+
+// image
+
+// export const ALLOWED_IMAGE_TYPES = ['image/jpeg', 'image/png', 'image/webp','image/avif'];
+export const MAX_IMAGE_SIZE = 5 * 1024 * 1024; // 5 MB
+
+export const MAX_IMAGES_PER_REQUEST = 10;
+export const ALLOWED_IMAGE_EXTENSIONS = ['.jpg', '.jpeg', '.png', '.avif', '.webp'];

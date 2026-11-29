@@ -61,3 +61,8 @@ export type Collection = Prisma.CollectionModel
  * 
  */
 export type HeroSlide = Prisma.HeroSlideModel
+/**
+ * Model HomeAboutSection
+ * 
+ */
+export type HomeAboutSection = Prisma.HomeAboutSectionModel

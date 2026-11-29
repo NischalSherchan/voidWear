@@ -57,3 +57,16 @@ enum MediaType {
   IMAGE
   VIDEO
 }
+
+
+model HomeAboutSection {
+  id        String   @id @default("singleton")
+  eyebrow   String                 
+  heading   String
+  summary   String                 
+  imgUrl    String
+  imgAlt    String   @default("")
+  buttonText String @default("Read Our Story")
+  publicId  String               
+  updatedAt DateTime @updatedAt
+}
