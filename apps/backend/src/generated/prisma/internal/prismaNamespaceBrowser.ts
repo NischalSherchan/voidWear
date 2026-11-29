@@ -54,7 +54,8 @@ export const ModelName = {
   User: 'User',
   Product: 'Product',
   Collection: 'Collection',
-  HeroSlide: 'HeroSlide'
+  HeroSlide: 'HeroSlide',
+  HomeAboutSection: 'HomeAboutSection'
 } as const
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -122,6 +123,21 @@ export const HeroSlideScalarFieldEnum = {
 } as const
 
 export type HeroSlideScalarFieldEnum = (typeof HeroSlideScalarFieldEnum)[keyof typeof HeroSlideScalarFieldEnum]
+
+
+export const HomeAboutSectionScalarFieldEnum = {
+  id: 'id',
+  eyebrow: 'eyebrow',
+  heading: 'heading',
+  summary: 'summary',
+  imgUrl: 'imgUrl',
+  imgAlt: 'imgAlt',
+  buttonText: 'buttonText',
+  publicId: 'publicId',
+  updatedAt: 'updatedAt'
+} as const
+
+export type HomeAboutSectionScalarFieldEnum = (typeof HomeAboutSectionScalarFieldEnum)[keyof typeof HomeAboutSectionScalarFieldEnum]
 
 
 export const SortOrder = {

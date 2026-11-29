@@ -400,7 +400,8 @@ export const ModelName = {
   User: 'User',
   Product: 'Product',
   Collection: 'Collection',
-  HeroSlide: 'HeroSlide'
+  HeroSlide: 'HeroSlide',
+  HomeAboutSection: 'HomeAboutSection'
 } as const
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -416,7 +417,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "user" | "product" | "collection" | "heroSlide"
+    modelProps: "user" | "product" | "collection" | "heroSlide" | "homeAboutSection"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -716,6 +717,80 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         }
       }
     }
+    HomeAboutSection: {
+      payload: Prisma.$HomeAboutSectionPayload<ExtArgs>
+      fields: Prisma.HomeAboutSectionFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.HomeAboutSectionFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HomeAboutSectionPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.HomeAboutSectionFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HomeAboutSectionPayload>
+        }
+        findFirst: {
+          args: Prisma.HomeAboutSectionFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HomeAboutSectionPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.HomeAboutSectionFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HomeAboutSectionPayload>
+        }
+        findMany: {
+          args: Prisma.HomeAboutSectionFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HomeAboutSectionPayload>[]
+        }
+        create: {
+          args: Prisma.HomeAboutSectionCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HomeAboutSectionPayload>
+        }
+        createMany: {
+          args: Prisma.HomeAboutSectionCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.HomeAboutSectionCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HomeAboutSectionPayload>[]
+        }
+        delete: {
+          args: Prisma.HomeAboutSectionDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HomeAboutSectionPayload>
+        }
+        update: {
+          args: Prisma.HomeAboutSectionUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HomeAboutSectionPayload>
+        }
+        deleteMany: {
+          args: Prisma.HomeAboutSectionDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.HomeAboutSectionUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.HomeAboutSectionUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HomeAboutSectionPayload>[]
+        }
+        upsert: {
+          args: Prisma.HomeAboutSectionUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HomeAboutSectionPayload>
+        }
+        aggregate: {
+          args: Prisma.HomeAboutSectionAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateHomeAboutSection>
+        }
+        groupBy: {
+          args: Prisma.HomeAboutSectionGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.HomeAboutSectionGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.HomeAboutSectionCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.HomeAboutSectionCountAggregateOutputType> | number
+        }
+      }
+    }
   }
 } & {
   other: {
@@ -804,6 +879,21 @@ export const HeroSlideScalarFieldEnum = {
 } as const
 
 export type HeroSlideScalarFieldEnum = (typeof HeroSlideScalarFieldEnum)[keyof typeof HeroSlideScalarFieldEnum]
+
+
+export const HomeAboutSectionScalarFieldEnum = {
+  id: 'id',
+  eyebrow: 'eyebrow',
+  heading: 'heading',
+  summary: 'summary',
+  imgUrl: 'imgUrl',
+  imgAlt: 'imgAlt',
+  buttonText: 'buttonText',
+  publicId: 'publicId',
+  updatedAt: 'updatedAt'
+} as const
+
+export type HomeAboutSectionScalarFieldEnum = (typeof HomeAboutSectionScalarFieldEnum)[keyof typeof HomeAboutSectionScalarFieldEnum]
 
 
 export const SortOrder = {
@@ -1081,6 +1171,7 @@ export type GlobalOmitConfig = {
   product?: Prisma.ProductOmit
   collection?: Prisma.CollectionOmit
   heroSlide?: Prisma.HeroSlideOmit
+  homeAboutSection?: Prisma.HomeAboutSectionOmit
 }
 
 /* Types for Logging */

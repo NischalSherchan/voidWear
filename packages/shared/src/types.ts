@@ -25,3 +25,9 @@ export interface HeroData {
   button2Link?: string;
   collections: string[];
 }
+
+export interface UploadedImage {
+  url: string;
+  publicId: string;
+}
+

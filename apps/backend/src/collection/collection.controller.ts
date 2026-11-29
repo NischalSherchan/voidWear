@@ -39,6 +39,7 @@ export class CollectionController {
     return this.collectionService.findActive();
   }
 
+  
   @Patch(':id')
   updateCollection(
     @Param('id', ParseCuidPipe) id: string,
